@@ -44,6 +44,7 @@
   footer { border-top:1px solid var(--line); padding-top:18px; color:var(--dim); font-size:15px; display:flex; flex-wrap:wrap; gap:8px 20px; }
   a { color:var(--pink); }
   @media (max-width:560px) { .intro { flex-direction:column; align-items:flex-start; } }
+  main { grid-template-columns:minmax(0,1fr); }
 </style>
 </head>
 <body>
@@ -54,7 +55,7 @@
     <div>
       <h1>Puff Patch: Picnic Friends</h1>
       <p class="lead">For iPhone and iPad. Hamham the hamster is having a picnic, and her plush friends are coming! Each friend shows a little picture of their wish. Find the treats, give them to your friend and watch them smile.</p>
-      <span class="soon" id="store">Coming to the App Store soon</span>
+      <a class="cta" id="store" href="https://apps.apple.com/app/id6839568095">Get it on the App Store</a>
     </div>
   </section>
 
@@ -75,14 +76,25 @@
   <section aria-label="Screenshots">
     <div class="shots">
       <img src="img/shot1.jpg" alt="Three islands of picnic fun" loading="lazy">
-      <img src="img/shot2.jpg" alt="Every friend has a wish" loading="lazy">
-      <img src="img/shot3.jpg" alt="Then a picnic feast" loading="lazy">
-      <img src="img/shot5.jpg" alt="Dive for pearls and stars" loading="lazy">
-      <img src="img/shot6.jpg" alt="A sparkly jewel show" loading="lazy">
-      <img src="img/shot7.jpg" alt="Stir a dreamy soup" loading="lazy">
-      <img src="img/shot8.jpg" alt="Play Twinkle Twinkle on the piano" loading="lazy">
-      <img src="img/shot9.jpg" alt="The Friends book with hearts and gifts" loading="lazy">
+      <img src="img/shot2.jpg" alt="New friends at every picnic" loading="lazy">
+      <img src="img/shot3.jpg" alt="Eight piano songs to open" loading="lazy">
+      <img src="img/shot4.jpg" alt="Then a picnic feast" loading="lazy">
+      <img src="img/shot5.jpg" alt="Apples, berries and tulips" loading="lazy">
+      <img src="img/shot6.jpg" alt="Dive for pearls and stars" loading="lazy">
+      <img src="img/shot7.jpg" alt="A sparkly jewel show" loading="lazy">
+      <img src="img/shot8.jpg" alt="Stir a dreamy soup" loading="lazy">
+      <img src="img/shot9.jpg" alt="Play the piano" loading="lazy">
+      <img src="img/shot10.jpg" alt="The Friends book with hearts and gifts" loading="lazy">
     </div>
+  </section>
+
+  <section class="card">
+    <h2>New in 1.1</h2>
+    <ul>
+      <li>New friends every picnic: four plush friends come with a new wish each time, including Panpan the red panda.</li>
+      <li>Hamham's Pantry keeps the extra treats you pick, plus the bubbles, jellyfish, turtles and fish you find at Bubble Reef.</li>
+      <li>The piano has eight songs. Open new ones with your treats, and they stay open.</li>
+    </ul>
   </section>
 
   <section class="card">
